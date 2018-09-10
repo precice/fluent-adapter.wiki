@@ -4,6 +4,6 @@ Welcome to the fluent-adapter wiki! Here you can find information specific to co
 
 ## Start here
 
-0. Install Fluent.
+0. [Install Fluent.](https://github.com/precice/fluent-adapter/wiki/Install-Fluent)
 1. [Build the fluent adapter.](https://github.com/precice/fluent-adapter/wiki/Build-the-adapter-(and-some-more-information))
 2. further steps?
