@@ -53,3 +53,7 @@ sudo chown -R 777 /ansys_inc/v191/aisol/WBMWRegistry/
 
 7. Test your installation by starting the workbench.
 
+**Troubleshooting:**
+
+* if ANSYS runs into problems when trying to connect to the license server, make sure that the following ports are open `1055, 1056, 2325`. You can check open ports by typing `sudo netstat -ntlp`
+
