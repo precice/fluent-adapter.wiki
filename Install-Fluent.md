@@ -32,6 +32,8 @@ If you want to install ANSYS on Ubuntu, you have to do the following steps **bef
 
 3. Update the database with `sudo updatedb`.
 
+4. Run `sudo dpkg-reconfigure dash`.
+
 4. Install ANSYS via the install assistant.
 
 5. Test your installation by starting the workbench.
