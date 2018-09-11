@@ -34,7 +34,22 @@ If you want to install ANSYS on Ubuntu, you have to do the following steps **bef
 
 4. Run `sudo dpkg-reconfigure dash`.
 
-4. Install ANSYS via the install assistant.
+5. Install ANSYS via the install assistant. Go to CD1/iso1 and type `sudo ./INSTALL`.
 
-5. Test your installation by starting the workbench.
+6. (optional) change ownership, if you don't want to always run ANSYS as `sudo`. 
+
+```
+sudo chown -R user:user ~/.ansys
+sudo chown -R user:user ~/.config
+```
+If you use ANSYS 18.2 run 
+```
+sudo chown -R 777 /ansys_inc/v182/aisol/WBMWRegistry/
+```
+or for ANSYS 19.1 run
+```
+sudo chown -R 777 /ansys_inc/v191/aisol/WBMWRegistry/
+```
+
+7. Test your installation by starting the workbench.
 
